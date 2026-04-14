@@ -1,0 +1,67 @@
+package com.edu.uce.negocio;
+
+public class Pedido {
+
+    private String cliente;
+    private String producto;
+    private double total;
+    private String correo;
+    private String telefono;
+
+    public Pedido() {
+
+    }
+    
+    public Pedido(String cliente, String producto, double total, String correo, String telefono) {
+        this.cliente = cliente;
+        this.producto = producto;
+        this.total = total;
+        this.correo = correo;
+        this.telefono = telefono;
+    }
+
+    public String getCleinte() {
+        return cliente;
+    }
+
+    public void setCliente(String cleinte) {
+        this.cliente = cleinte;
+    }
+
+    public String getProducto() {
+        return producto;
+    }
+
+    public void setProducto(String producto) {
+        this.producto = producto;
+    }
+
+    public double getTotal() {
+        return total;
+    }
+
+    public void setTotal(double total) {
+        this.total = total;
+    }
+
+    public String getCliente() {
+        return cliente;
+    }
+
+    public String getCorreo() {
+        return correo;
+    }
+
+    public void setCorreo(String correo) {
+        this.correo = correo;
+    }
+
+    public String getTelefono() {
+        return telefono;
+    }
+
+    public void setTelefono(String telefono) {
+        this.telefono = telefono;
+    }
+    
+}
