@@ -8,5 +8,12 @@ public class App {
         PedidoService ps = new PedidoService();
         ps.registrar(pedido);
 
+        Pedido pedido2 = new Pedido("David Salazar", "Coca Cola", 120.0, "dasalazari@uce.edu.ec", "0999999999");
+        ps.registrar(pedido2);
+
+        Pedido pedido3 = new Pedido("David Salazar", "Coca Cola", 70.0, "dasalazari@uce.edu.ec", "0999999999");
+        ps.registrar(pedido3);
+
+
     }
 }
